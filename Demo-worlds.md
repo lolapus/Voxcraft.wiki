@@ -1,1 +1,1 @@
-Demo worlds can be found in the DemoWorlds folder in the code section at the top. Download and extract the folder to a safe location. Open the folder and move any worlds you would like to try to the voxelGameSaves folder.
+Demo worlds can be found in the ExampleWorlds folder in the code section at the top. Download and extract the folder to a safe location. Open the folder and move any worlds you would like to try to the voxelGameSaves folder.
